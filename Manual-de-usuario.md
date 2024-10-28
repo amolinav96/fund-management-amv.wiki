@@ -20,9 +20,6 @@ Nota: Revisar el listado de fondos antes de realizar una transacción.
 
 <img width="673" alt="image" src="https://github.com/user-attachments/assets/f823e6ac-100f-43cc-844d-3f4cb8cd543e">
 
-
-<img width="673" alt="image" src="https://github.com/user-attachments/assets/aa1e71ed-535d-46fa-892b-02ea8c4a4c8b">
-
 Cancelar una suscripción
 
 Para realizar una cancelación debemos ingresar la identificación de la suscripción.
