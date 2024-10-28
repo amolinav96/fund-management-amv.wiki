@@ -4,7 +4,7 @@ También se plantea utilizar MVC como arquitectura base para crear (Controllers,
 
 A nivel de seguridad se plantea utilizar JWT Spring security.
 
-A nivel de despliegue se plantea subir la imagen del repositorio en una EC2 de amazon.
+A nivel de despliegue se plantea utilizar CloudFormation para que a través de un archivo .yml de forma automática se construya un bucket de s3 para subir los archivos de Front y una Maquina EC2 para subir un contenedor con la imagen del Back.
 
 Modelo de datos
 
